@@ -1854,3 +1854,17 @@ img {
         scroll-behavior: auto !important;
     }
 }
+/* Correction des contrastes */
+
+.discover-link {
+    color: #70582e;
+}
+
+#carte button[role="tab"][aria-selected="false"] {
+    color: #59574e;
+    opacity: 1;
+}
+
+#carte .menu-grid .dish-price {
+    color: #70582e;
+}

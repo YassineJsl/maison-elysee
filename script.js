@@ -12,7 +12,7 @@ const menu = {
         items: [
 
             [
-                "Saint-Jacques nacrées",
+                "Saint-JacquKes nacrées",
                 "Crème de céleri, huile de persil, citron confit",
                 "28 €"
             ],
