@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Maison Élysée, une table gastronomique imaginaire à Lyon.">
+
+    <title>Maison Élysée — Gastronomie française à Lyon</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="canonical" href="https://maison-elysee-gastronomie.netlify.app/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maison Élysée — Gastronomie française">
+<meta property="og:description" content="Découvrez Maison Élysée, un concept de restaurant gastronomique contemporain à Lyon.">
+<meta property="og:url" content="https://maison-elysee-gastronomie.netlify.app/">
+<meta property="og:image" content="https://maison-elysee-gastronomie.netlify.app/assets/table.webp">
+<meta property="og:locale" content="fr_FR">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#242923">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header id="top" class="header">
+
+        <a class="brand" href="#top" aria-label="Maison Élysée accueil">
+            <span class="monogram">MÉ</span>
+            <span class="brandtype">
+                MAISON ÉLYSÉE
+                <small>GASTRONOMIE · LYON</small>
+            </span>
+        </a>
+
+        <button class="navtoggle" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav aria-label="Navigation principale">
+            <a href="#maison">La Maison</a>
+            <a href="#carte">La Carte</a>
+            <a href="#chef">Le Chef</a>
+            <a href="#avis">Avis</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="btn outline topreserve" data-reserve>
+            Réserver une table
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- Accueil -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span></span>
+                    Cuisine française contemporaine
+                    <span></span>
+                </p>
+
+                <h1>
+                    L'art de recevoir.<br>
+                    <em>Le goût de l'essentiel.</em>
+                </h1>
+
+                <p class="hero-sub">
+                    Au cœur de Lyon, une cuisine d'instinct et de saison,
+                    pensée pour les instants qui comptent.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn gold" href="#carte">
+                        Découvrir la carte
+                    </a>
+
+                    <button class="btn outline" data-reserve>
+                        Réserver une table
+                    </button>
+                </div>
+</div>
+
+<div class="opening-bar">
+
+    <span>Mardi — Samedi</span>
+    <span>Déjeuner : 12h – 14h</span>
+    <span>Dîner : 19h – 22h</span>
+
+</div>
+
+</div>
+            </div>
+
+            <a class="scroll" href="#maison">
+                <i></i>
+                Découvrir
+            </a>
+
+            <span class="hero-label">
+                MAISON ÉLYSÉE — LYON, FRANCE
+            </span>
+
+        </section>
+</section>
+
+<a href="#maison" class="discover-link">
+    Découvrir
+    <span>↓</span>
+</a>
+        <!-- Présentation du restaurant -->
+        
+        <section class="intro section" id="maison">
+
+            <div class="intro-img">
+                <img src="assets/table.webp"
+                     alt="Table raffinée dans une salle lumineuse"
+                     loading="lazy">
+
+                <div class="frame"></div>
+            </div>
+
+            <div class="intro-copy">
+
+                <p class="kicker">L'esprit de la maison</p>
+
+                <h2>
+                    Une table.<br>
+                    Une <em>émotion.</em>
+                </h2>
+
+                <p>
+                    Maison Élysée imagine une gastronomie française sincère
+                    et contemporaine, où chaque détail invite à ralentir.
+                    Des produits choisis avec soin, des assiettes de saison
+                    et un accueil attentif composent une expérience à part.
+                </p>
+
+                <p>
+                    Dans un écrin intime aux matières naturelles,
+                    la cuisine rencontre l'hospitalité lyonnaise.
+                </p>
+
+                <a href="#chef" class="textlink">
+                    Découvrir notre philosophie
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Carte gastronomique -->
+
+        <section class="menu section" id="carte">
+
+            <div class="center section-heading">
+
+                <p class="kicker">Une cuisine de saison</p>
+
+                <h2>À <em>la carte</em></h2>
+
+                <p>
+                    Des créations délicates, au rythme des produits
+                    et des inspirations du chef.
+                </p>
+
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Catégories de la carte">
+
+                <button role="tab" aria-selected="true" data-tab="entrees">
+                    Entrées
+                </button>
+
+                <button role="tab" aria-selected="false" data-tab="plats">
+                    Plats
+                </button>
+
+                <button role="tab" aria-selected="false" data-tab="desserts">
+                    Desserts
+                </button>
+
+                <button role="tab" aria-selected="false" data-tab="menus">
+                    Menus dégustation
+                </button>
+
+                <button role="tab" aria-selected="false" data-tab="boissons">
+                    Boissons
+                </button>
+
+            </div>
+
+            <div class="menu-grid">
+
+                <div class="menu-photo">
+
+                    <img id="menu-img"
+                         src="assets/entree.webp"
+                         alt="Assiette gastronomique"
+                         loading="lazy">
+
+                    <p id="menu-caption">Les entrées</p>
+
+                </div>
+
+                <div class="menu-list"
+                     role="tabpanel"
+                     id="menu-list">
+                </div>
+
+            </div>
+
+            <p class="note center">
+                Carte illustrative, susceptible d'évoluer selon les saisons.
+                Prix TTC. Allergènes : demandez conseil à l'équipe.
+            </p>
+<div class="menu-reservation">
+
+    <button class="btn gold" data-reserve>
+        Réserver une table
+    </button>
+
+</div>
+        </section>
+
+        <!-- Présentation du chef -->
+
+        <section class="chef" id="chef">
+
+            <div class="chef-image">
+
+    <img src="https://images.pexels.com/photos/28703301/pexels-photo-28703301.jpeg?auto=compress&cs=tinysrgb&w=1200"
+         alt="Chef en cuisine — photo d'illustration"
+         loading="lazy">
+
+</div>
+
+            <div class="chef-copy">
+
+                <p class="kicker">Derrière les fourneaux</p>
+
+                <h2>
+                    La passion<br>
+                    du <em>juste goût.</em>
+                </h2>
+
+                <blockquote>
+                    « La simplicité est le luxe le plus exigeant. »
+                </blockquote>
+
+                <p>
+                    À la tête de cette table imaginaire, le chef Gabriel Laurent
+                    développe une cuisine de précision, inspirée par le terroir
+                    français. Chaque création raconte le produit, son origine
+                    et le plaisir de partager.
+                </p>
+
+                <p class="chef-name">
+                    Gabriel Laurent
+                    <small>Chef de cuisine — personnage fictif</small>
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Avis clients -->
+<!-- Galerie de photographies -->
+
+<section class="gallery section" id="galerie">
+
+    <div class="section-heading center">
+
+        <p class="kicker">L'expérience Maison Élysée</p>
+
+        <h2>Un univers <em>à découvrir.</em></h2>
+
+    </div>
+
+    
+        <div class="gallery-grid">
+
+    <div class="gallery-item">
+
+        <img src="https://images.pexels.com/photos/19039292/pexels-photo-19039292.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Restaurant gastronomique élégant"
+             loading="lazy">
+
+        <span>L'art de recevoir</span>
+
+    </div>
+
+
+    <div class="gallery-item">
+
+        <img src="https://images.pexels.com/photos/28442611/pexels-photo-28442611.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Le savoir-faire du chef"
+             loading="lazy">
+
+        <span>Le savoir-faire</span>
+
+    </div>
+
+
+    <div class="gallery-item">
+
+        <img src="https://images.pexels.com/photos/18280362/pexels-photo-18280362.jpeg?auto=compress&cs=tinysrgb&w=800"
+             alt="Assiette gastronomique raffinée"
+             loading="lazy">
+
+        <span>Les créations du chef</span>
+
+    </div>
+
+</div>
+
+    <p class="note center">
+        Photographies d'illustration.
+    </p>
+
+</section>
+
+
+<!-- Agrandissement des photographies -->
+
+<dialog id="gallery-dialog" aria-label="Photographie agrandie">
+
+    <button type="button"
+            class="gallery-close"
+            data-close
+            aria-label="Fermer">
+        ×
+    </button>
+
+    <img id="gallery-full-image" alt="">
+
+</dialog>
+        <section class="reviews section" id="avis">
+
+            <div class="section-heading center">
+
+                <p class="kicker">Vos impressions</p>
+
+                <h2>Les mots <em>de nos hôtes.</em></h2>
+
+                <p>Partagez votre expérience de Maison Élysée.</p>
+
+            </div>
+
+            <div class="review-summary">
+
+                <div class="rating-big">
+
+                    <strong id="avg">—</strong>
+
+                    <span id="rating-stars">☆☆☆☆☆</span>
+
+                    <small id="count">Aucun avis</small>
+
+                </div>
+
+                <button class="btn dark" id="write-review">
+                    Laisser un avis
+                </button>
+
+            </div>
+
+            <div id="review-grid" class="review-grid"></div>
+
+            <p class="note center">
+                Les avis sont enregistrés sur cet appareil dans cette version
+                de démonstration.
+            </p>
+
+        </section>
+
+        <!-- Contact et informations -->
+<!-- Questions fréquentes -->
+
+<section class="faq section" id="faq">
+
+    <div class="section-heading center">
+
+        <p class="kicker">Informations pratiques</p>
+
+        <h2>Questions <em>fréquentes.</em></h2>
+
+    </div>
+
+    <div class="faq-list">
+
+        <details class="faq-item">
+
+            <summary>
+                Faut-il réserver à l'avance ?
+            </summary>
+
+            <p>
+                Nous recommandons de réserver à l'avance,
+                particulièrement pour les services du soir
+                et du week-end.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                Proposez-vous des plats végétariens ?
+            </summary>
+
+            <p>
+                Notre carte comprend des créations végétariennes.
+                Pour toute demande particulière, nous vous invitons
+                à vous renseigner auprès de l'établissement.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                Comment signaler une allergie alimentaire ?
+            </summary>
+
+            <p>
+                Il est important de prévenir l'équipe avant votre repas
+                afin de vérifier les ingrédients, les possibilités
+                d'adaptation et les risques de contamination croisée.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                La carte change-t-elle régulièrement ?
+            </summary>
+
+            <p>
+                Notre cuisine s'inspire des saisons et des produits
+                disponibles. La carte évolue selon les inspirations
+                du chef.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                Quelle tenue est recommandée ?
+            </summary>
+
+            <p>
+                Une tenue élégante et décontractée est recommandée
+                pour profiter pleinement de l'expérience Maison Élysée.
+            </p>
+
+        </details>    
+
+    </div>
+
+</section>
+        <section class="contact section" id="contact">
+
+            <div class="contact-copy">
+
+                <p class="kicker">Nous retrouver</p>
+
+                <h2>
+                    Votre prochain<br>
+                    <em>moment d'exception.</em>
+                </h2>
+
+                <div class="details">
+
+                    <div>
+
+                        <h3>Adresse</h3>
+
+                        <p>
+                            Place Bellecour, Presqu'île<br>
+                            69002 Lyon, France<br>
+                            <small>
+                                Localisation illustrative — restaurant fictif
+                            </small>
+                        </p>
+
+                        <a class="textlink"
+                           href="https://www.google.com/maps/search/?api=1&query=Place+Bellecour+Lyon"
+                           target="_blank"
+                           rel="noopener">
+
+                            Voir le quartier
+
+                        </a>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Horaires</h3>
+
+                        <p>
+                            Mardi au samedi<br>
+                            Déjeuner : 12h – 14h<br>
+                            Dîner : 19h – 22h<br>
+                            Dimanche et lundi : fermé
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <button class="btn gold" data-reserve>
+                    Réserver une table
+                </button>
+
+            </div>
+
+            <div class="contact-img">
+
+                <img src="assets/salle.webp"
+                     loading="lazy"
+                     alt="Salle de restaurant élégante">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+
+    <footer>
+
+        <div class="footer-top">
+
+            <a class="brand" href="#top">
+
+                <span class="monogram">MÉ</span>
+
+                <span class="brandtype">
+                    MAISON ÉLYSÉE
+                    <small>GASTRONOMIE · LYON</small>
+                </span>
+
+            </a>
+
+           <div class="footerlinks">
+
+    <a href="#maison">La Maison</a>
+    <a href="#carte">La Carte</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#avis">Avis</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+
+</div>
+
+            <a class="backtop" href="#top">
+    Retour à l'accueil ↑
+</a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>© 2026 Maison Élysée</span>
+
+            <span>
+                Projet conceptuel · Restaurant fictif · Portfolio web
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- Formulaire d'avis -->
+
+    <dialog id="review-dialog">
+
+        <form id="review-form">
+
+            <button type="button"
+                    class="close"
+                    data-close
+                    aria-label="Fermer">
+                ×
+            </button>
+
+            <p class="kicker">Votre expérience</p>
+
+            <h2>Laisser un <em>avis</em></h2>
+
+            <label>Votre note</label>
+
+            <div class="stars"
+                 role="group"
+                 aria-label="Note de 1 à 5 étoiles">
+            </div>
+
+            <label for="review-name">
+                Prénom ou pseudonyme
+            </label>
+
+            <input id="review-name"
+                   maxlength="40"
+                   required
+                   placeholder="Votre prénom">
+
+            <label for="review-text">
+                Votre commentaire
+            </label>
+
+            <textarea id="review-text"
+                      required
+                      maxlength="600"
+                      rows="4"
+                      placeholder="Racontez votre expérience…"></textarea>
+
+            <p class="form-error" id="review-error" role="alert"></p>
+
+            <button class="btn dark" type="submit">
+                Publier mon avis
+            </button>
+
+        </form>
+
+    </dialog>
+
+    <!-- Formulaire de réservation -->
+
+    <dialog id="reserve-dialog">
+
+        <form id="reserve-form">
+
+            <button type="button"
+                    class="close"
+                    data-close
+                    aria-label="Fermer">
+                ×
+            </button>
+
+            <p class="kicker">À votre table</p>
+
+            <h2>Réserver une <em>table</em></h2>
+
+            <p class="note">
+                Formulaire de démonstration —
+                aucune réservation réelle ne sera envoyée.
+            </p>
+
+            <label for="reserve-name">Prénom</label>
+
+            <input id="reserve-name"
+                   required
+                   placeholder="Votre prénom">
+
+            <div class="form-row">
+
+                <div>
+
+                    <label for="date">Date</label>
+
+                    <input type="date" id="date" required>
+
+                </div>
+
+                <div>
+
+                    <label for="guests">Convives</label>
+
+                    <select id="guests">
+
+                        <option>1 personne</option>
+                        <option selected>2 personnes</option>
+                        <option>3 personnes</option>
+                        <option>4 personnes</option>
+                        <option>5 personnes</option>
+                        <option>6 personnes</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <label for="time">Heure</label>
+
+            <select id="time">
+
+                <option>12:00</option>
+                <option>12:30</option>
+                <option>13:00</option>
+                <option>19:00</option>
+                <option>19:30</option>
+                <option>20:00</option>
+                <option>20:30</option>
+                <option>21:00</option>
+
+            </select>
+
+            <p class="form-error" id="reserve-error"></p>
+
+            <button class="btn dark" type="submit">
+                Confirmer la demande
+            </button>
+
+            <p id="reserve-success" role="status"></p>
+
+        </form>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
