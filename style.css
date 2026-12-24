@@ -213,7 +213,7 @@ h1 em {
     min-height: 680px;
     height: calc(100svh - 88px);
     max-height: 900px;
-    background: #302a23 url('https://images.pexels.com/photos/31372786/pexels-photo-31372786.jpeg?auto=compress&cs=tinysrgb&w=1920') center/cover no-repeat;
+    background: #302a23 url('assets/hero-desktop.webp') center/cover no-repeat;
     display: grid;
     place-items: center;
     text-align: center;
@@ -1867,4 +1867,9 @@ img {
 
 #carte .menu-grid .dish-price {
     color: #70582e;
+}
+@media (max-width: 760px) {
+    .hero {
+        background-image: url('assets/hero-mobile.webp');
+    }
 }

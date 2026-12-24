@@ -12,7 +12,7 @@ const menu = {
         items: [
 
             [
-                "Saint-JacquKes nacrées",
+                "Saint-Jacques nacrées",
                 "Crème de céleri, huile de persil, citron confit",
                 "28 €"
             ],
@@ -864,31 +864,6 @@ document.getElementById("menu-list").addEventListener("click", function(event) {
 /* =========================
    PRÉCHARGEMENT DES PHOTOS
 ========================= */
-
-const preloadedPhotos = [];
-
-window.addEventListener("load", () => {
-
-    Object.values(photosPlats).forEach((id, index) => {
-
-        setTimeout(() => {
-
-            const photo = new Image();
-
-            photo.src =
-                "https://images.pexels.com/photos/" +
-                id +
-                "/pexels-photo-" +
-                id +
-                ".jpeg?auto=compress&cs=tinysrgb&w=1200";
-
-            preloadedPhotos.push(photo);
-
-        }, index * 150);
-
-    });
-
-});
 
 /* =========================
    ANIMATIONS AU DÉFILEMENT

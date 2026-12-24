@@ -28,7 +28,8 @@
 <meta name="theme-color" content="#242923">
 <link rel="preconnect" href="https://images.pexels.com">
 
-<link rel="preload" as="image" href="https://images.pexels.com/photos/31372786/pexels-photo-31372786.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-mobile.webp" media="(max-width: 760px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-desktop.webp" media="(min-width: 761px)" fetchpriority="high">
 </head>
 
 <body>
@@ -248,9 +249,11 @@
             <div class="chef-image">
 
     <img src="assets/chef.webp"
+     alt="Chef en cuisine — photo d'illustration"
+     width="960"
+     height="1440"
+     loading="lazy">
          alt="Chef en cuisine — photo d'illustration"
-         width="960"
-         height="1440"
          loading="lazy">
 
 </div>
@@ -649,6 +652,10 @@
 
     </dialog>
 
+
+
+
+
     <!-- Formulaire de réservation -->
 
     <dialog id="reserve-dialog">
@@ -674,7 +681,7 @@
             <label for="reserve-name">Prénom</label>
 
             <input id="reserve-name"
-                   required
+                    required
                    placeholder="Votre prénom">
 
             <div class="form-row">
