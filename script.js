@@ -878,6 +878,7 @@ if (
 
     const scrollElements = document.querySelectorAll(
 
+        ".discover-link, " +
         ".intro-img, " +
         ".intro-copy, " +
         ".section-heading, " +
